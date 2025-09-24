@@ -1,13 +1,230 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MP1</title>
-    </head>
-    <body>
-        <h1>Hello World! Welcome to MP1!</h1>
-        <img src="assets/image.jpg">
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio | Rohan Patil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link id='favicon' rel="shortcut icon" href="./assets/favicon.png" type="image/x-png">
+</head>
+<body class="body">
+    <header id="header">
+        <nav id="navbar" class="navbar">
+            <div class="nav-left">
+                <a href="/" class="logo"><i class="fab fa-node-js"></i> Rohan</a>
+            </div>
+            <ul class="navbar-elements">
+                <li><a href="#home" class="navbar-element active">Home</a></li>
+                <li><a href="#about" class="navbar-element">About</a></li>
+                <li><a href="#experience" class="navbar-element">Experience</a></li>
+                <li><a href="#projects" class="navbar-element">Projects</a></li>
+                <li><a href="#skills" class="navbar-element">Skills</a></li>
+                <li><a href="#photography" class="navbar-element">Photography</a></li>
+                <li><a href="#contact" class="navbar-element">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="section intro">
+        <div class="intro-content">
+            <h1>Rohan Patil</h1>
+            <h3>Software Engineer</h3>
+            <div class="bio">
+                <p>
+                    Hello, I’m Rohan — I have 3 years of professional experience in software development and recently completed an internship at Amazon. 
+                    I’m now pursuing my Master’s in Computer Science at UIUC. Always open to connecting and collaborating!
+                </p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/rohan-patil-42b9431a4" target="_blank" aria-label="LinkedIn Profile">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/rohanPatil-tech" target="_blank" aria-label="GitHub Profile">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="section about">
+        <div class="container">
+            <img src="assets/profileImg.jpg" alt="Rohan Patil" class="profile-image">
+            <h2>About Me</h2>
+            <p>I’m Rohan Patil, passionate about building scalable systems and applying machine learning to solve real-world problems.</p>
+            <p>With 3 years of software industry experience and a recent internship at Amazon, I bring both practical skills and academic depth.</p>
+            <p>Currently, I’m pursuing my Master’s at UIUC, focusing on distributed systems, AI, and software engineering research.</p>
+        </div>
+    </section>
+
+    
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class = "container-title">
+                <h2>Experience</h2>
+            </div>
+            <div class="exp-grid">
+                <div class="exp-card">
+                    <h3>Amazon</h3>
+                    <p>Software Development Intern</p>
+                    <p>May 2025 - August 2025</p>
+                    <button class="modal-btn" data-target="popup-one">Learn More</button>
+                </div>
+                <div class="exp-card">
+                    <h3>PTC Software</h3>
+                    <p>Softare Engineer</p>
+                    <p>July 2022 - July 2024</p>
+                    <button class="modal-btn" data-target="popup-two">Learn More</button>
+                </div>
+                <div class="exp-card">
+                    <h3>PTC Software - Internship</h3>
+                    <p>Research & Development Intern</p>
+                    <p>August 2021 - June 2022</p>
+                    <button class="modal-btn" data-target="popup-three">Learn More</button>
+                </div>
+                <div class="exp-card">
+                    <h3>Persistent Systems</h3>
+                    <p>Software Intern</p>
+                    <p>May 2021 - July 2021</p>
+                    <button class="modal-btn" data-target="popup-four">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section project">
+        <video autoplay muted loop id="proj-video">
+            <source src="assets/codingBackground.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <div class="container">
+            <div class = "container-title">
+                <h2>Projects</h2>
+            </div>
+            <div class="proj-carousel">
+                <div class="carousel-wrapper">
+                    <div class="carousel-slide active-slide eco-bg">
+                        <h3>Stream Processing System</h3>
+                        <h2>Lorem ipsum dolor sit amet.</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci, quo? Possimus ipsa ut eos earum?</p>
+                    </div>
+                    <div class="carousel-slide">
+                        <h3>AI Based Proxy Detector</h3>
+                        <h2>Lorem ipsum dolor, sit amet consectetur adipisicing.</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit cum id minus quae.</p>
+                    </div>
+                    <div class="carousel-slide">
+                        <h3>Risk Auto Flow</h3>
+                        <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reprehenderit accusantium alias minima, laboriosam quaerat quisquam exercitationem esse quos! Libero, error.</p>
+                    </div>
+                </div>
+                <button class="carousel-btn prev">&#10094;</button>
+                <button class="carousel-btn next">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                </div>
+                <div class="skill-category">
+                    <h3>Systems</h3>
+                </div>
+                <div class="skill-category">
+                    <h3>Databases</h3>
+                </div>
+                <div class="skill-category">
+                    <h3>Generative AI</h3>
+                </div>
+                <div class="skill-category">
+                    <h3>Full Stack Development</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="photography" class="section video-section">
+        <div class="container">
+            <div class = "container-title">
+                <h2>Photography</h2>
+            </div>
+            <video autoplay muted loop id="project-demo-video" controls>
+                <source src="assets/backgroundVideo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <p>Great things start with a simple hello 🤗</p>
+            <h2>Contact Me</h2>
+            <form id="contact-form" action="#">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="popup-window" id="popup-one">
+        <div class="popup-content">
+            <span class="close-btn">&times;</span>
+            <h3>Amazon Internship - Software Developer</h3>
+            <p>This project involved tackling complex backend challenges, enhancing scalability, and optimizing performance for large-scale systems.</p>
+        </div>
+    </div>
+
+    <div class="popup-window" id="popup-two">
+        <div class="popup-content">
+            <span class="close-btn">&times;</span>
+            <h3>PTC Software - Software Engineer</h3>
+            <p>Worked on full-stack development projects, integrating modern frameworks, and improving system reliability across multiple platforms.</p>
+        </div>
+    </div>
+
+    <div class="popup-window" id="popup-three">
+        <div class="popup-content">
+            <span class="close-btn">&times;</span>
+            <h3>PTC Software - R&D Internship</h3>
+            <p>Explored innovative solutions, developed prototypes, and conducted performance analysis to drive improvements in software design.</p>
+        </div>
+    </div>
+
+    <div class="popup-window" id="popup-four">
+        <div class="popup-content">
+            <span class="close-btn">&times;</span>
+            <h3>Persistent Systems - Software Intern</h3>
+            <p>Contributed to building reliable features, collaborating in agile teams, and enhancing the quality of software through rigorous testing.</p>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <p>Made by Rohan</p>
+        <div class="social-links">
+            <a href="#"><i class="fa-solid fa-heart"></i></a>
+        </div>
+    </footer>
+
+</body>
 </html>
